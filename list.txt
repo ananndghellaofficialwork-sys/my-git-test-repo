@@ -13,6 +13,11 @@ pork
 rabbit
 
 Dairy
+milk
+egg
+yougurt
+butter
+cheese
 
 Household
 

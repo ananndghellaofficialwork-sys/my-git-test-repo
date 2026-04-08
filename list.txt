@@ -5,6 +5,12 @@ Strwaberrries
 Apples
 
 Meat
+Sausages
+bacon
+lamb
+beef
+pork
+rabbit
 
 Dairy
 
